@@ -1,0 +1,86 @@
+export const clientFormData = {
+  client_id: "",
+  client_name: "",
+  trading_name: "",
+  registration_number: "",
+  email: "",
+  work_number: { number: "", countryCode: "", dialCode: "" },
+  mobile_number: { number: "", countryCode: "", dialCode: "" },
+  gst_reference: "",
+  date_of_birth: "",
+  notes: "",
+  office_address: {
+    phone_number: "",
+    flat_no: "",
+    street_name: "",
+    zip_code: "",
+    city: "",
+    province: "",
+    country: "",
+  },
+  billing_address: {
+    phone_number: "",
+    flat_no: "",
+    street_name: "",
+    zip_code: "",
+    city: "",
+    province: "",
+    country: "",
+  },
+};
+
+export const itemsFormData = {
+  product_name: "",
+  category: "",
+  description: "",
+  valid_from: "",
+  valid_until: "",
+  serial_number: "",
+  value: 0,
+  total_stock: 0,
+  in_stock: 0,
+  discount: 0,
+  taxation: 0,
+  tax_amount: 0,
+  discount_amount: 0,
+  price: 0,
+  notes: "",
+  product_id: null,
+};
+
+export const invoiceFormData = {
+  invoice_name: "",
+  client: "",
+  due_date: "",
+  valid_from: "",
+  valid_until: "",
+  quantity: 0,
+  net_amount: 0,
+  taxation: 0,
+  total_tax_amount: 0,
+  gross_amount: 0,
+  items: [],
+  invoice_id: "",
+  invoiceNumber: "",
+};
+
+export const paymentFormData = {
+  cheque_number: null,
+  client_name: "",
+  client_id:"",
+  commission_by_customer: "false",
+  invoice_amount: 0,
+  invoice_id: "",
+  mode_of_payment: "",
+  payment_due_date: "",
+  payment_id: "",
+  payment_note: "",
+  payment_state: "saved",
+  schedule_date: "",
+};
+
+export const modeOfPaymentOptions = [
+  { id: 1, label: "cash", value: "Cash" },
+  { id: 2, label: "online_payment", value: "Online Payment" },
+  { id: 3, label: "cheque", value: "Cheque" },
+];

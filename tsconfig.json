@@ -1,0 +1,24 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "jsx": "react-native",
+    "module": "esnext",
+    "moduleResolution": "node",
+    "target": "esnext",
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    "nativewind-env.d.ts"
+, "app/auth/register.jsx", "app/home/client.jsx", "components/form/ClientForm.jsx", "app/home/settings.jsx", "app/auth/forgot.jsx", "app/home/client/[id].jsx", "app/home/client/[id].jsx", "app/home/client/addClient.jsx", "app/home/items.jsx", "app/home/invoices.jsx", "app/home/payments.jsx", "components/settings/MyProfile.tsx", "components/Demo.jsx"  ]
+}
